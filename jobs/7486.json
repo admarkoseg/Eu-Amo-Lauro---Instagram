@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Cursos grátis",
  "title": "*Cursos online grátis do Sebrae:* estude de casa, no seu horário",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7486/cand-12.jpg",
+ "credit": "Capacitação em Lauro · Foto: Viviane Moreira/Prefeitura de Lauro",
+ "pan": 0.4,
  "photo_pages": [
   "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-oferece-417-cursos-online-gratuitos-para-pequenos-negocios/",
   "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-oferece-curso-gratuito-de-gestao-financeira-para-pequenos-negocios/",
