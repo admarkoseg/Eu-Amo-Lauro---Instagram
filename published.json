@@ -398,5 +398,10 @@
   "feed": "18107791328528811",
   "story": "17919115482559506",
   "obs": "automático"
+ },
+ "7572": {
+  "feed": "17884340832630340",
+  "story": "17886978681626914",
+  "obs": "automático; story saiu na 2ª tentativa (1ª deu 'resource does not exist'), conferir duplicado"
  }
 }
