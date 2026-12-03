@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Onde resolver",
  "title": "Onde descartar *lixo eletrônico* em Lauro",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7572/cand-6.jpg",
+ "credit": "Descarte de eletrônicos em Lauro · Foto: Jean Victor/Prefeitura de Lauro de Freitas",
+ "pan": 0.45,
  "extra_image_urls": [
   "https://euamolauro.com.br/wp-content/uploads/2026/12/ecoponto-lixo-eletronico-projeto-ilhas.jpg",
   "https://euamolauro.com.br/wp-content/uploads/2026/12/oficina-projeto-ilhas-lauro-de-freitas.jpg"
