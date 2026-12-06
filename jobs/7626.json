@@ -4,8 +4,8 @@
  "kind": "carousel",
  "label": "Sua cidade",
  "title": "*Novo PDDU*: audiência pública nesta segunda (7/12), às 14h",
- "cover_file": "",
- "credit": "",
+ "cover_file": "covers/7626/cand-17.jpg",
+ "credit": "Vista aérea de Lauro · Foto: Arquivo/Prefeitura de Lauro",
  "pan": 0.5,
  "photo_pages": [
   "https://laurodefreitas.ba.gov.br/site/noticia/1122026-lauro-de-freitas-realiza-audiencia-publica-de-abertura-do-processo-de-construcao-do-pddu-na-segunda-feira-7/8290",
@@ -28,9 +28,10 @@
    "label": "Oficinas",
    "heading": "De 9 a 16/12 nos bairros",
    "bullets": [
-    "Portão: qua (9/12), 9h | Vilas e região: qui (10/12), 17h30",
-    "Itinga e Pq. São Paulo: sex (11/12), 9h | Areia Branca e região: seg (14/12), 9h",
-    "Vida Nova, Quingoma e Caji: ter (15/12), 9h | Centro e região: qua (16/12), 9h"
+    "Portão: quarta (9/12), às 9h",
+    "Vilas e região: quinta (10/12), às 17h30",
+    "Itinga e Pq. São Paulo: sexta (11/12), às 9h",
+    "Areia Branca (14), Vida Nova (15) e Centro (16/12), às 9h"
    ]
   },
   {
