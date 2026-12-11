@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Férias",
  "title": "Autorização de *viagem de menor*: quando precisa e como fazer",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7731/cand-9.jpg",
+ "credit": "Praia em Lauro de Freitas · Foto: Viviane Moreira/Prefeitura de Lauro de Freitas",
+ "pan": 0.45,
  "photo_pages": [
   "https://www.ba.gov.br/infraestrutura/noticia/2024-03/11790/condicoes-para-viagem-de-menores-nos-onibus-intermunicipais",
   "https://www.tjba.jus.br/portal/criancas-e-adolescentes-podem-necessitar-de-autorizacao-para-viajar/",
@@ -21,7 +21,7 @@
     "Viajando sozinho, sem pai, mãe ou responsável",
     "Com adulto que não é parente ou não prova o parentesco",
     "Com o pai ou com a mãe, não precisa"
-  ]
+   ]
   },
   {
    "label": "Quem dispensa",
