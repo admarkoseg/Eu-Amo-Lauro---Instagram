@@ -4,8 +4,8 @@
  "kind": "carousel",
  "label": "Previsão do tempo",
  "title": "Vai dar praia? *Dá, sim!* Fim de semana em Lauro",
- "cover_file": "",
- "credit": "",
+ "cover_file": "covers/7734/cand-3.jpg",
+ "credit": "Orla de Lauro · Foto: Viviane Moreira/Prefeitura de Lauro de Freitas",
  "pan": 0.5,
  "cover_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Praia_Buraco_da_Velha_-_Lauro_de_Freitas_-_Bahia.jpg?width=1600",
  "extra_image_urls": [
