@@ -72,3 +72,6 @@ Toda matéria publicada em euamolauro.com.br ganha, no mesmo dia, uma versão no
      (`https://raw.githubusercontent.com/admarkoseg/eu-amo-lauro---instagram/<SHA>/posts/<id>/<arquivo>`).
 8. **Registrar** em `published.json` (`"<id>": {"feed": media_id, "story": media_id}`), commit e push.
 9. **Avisar** o dono no resumo final: formato, foto escolhida (origem/crédito) e IDs; ou o que falhou.
+
+## Vocabulário da casa
+- Nunca usar "feira de adoção": é sempre "evento de adoção" (texto, legenda e artes).
