@@ -1,0 +1,1415 @@
+<!-- <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> -->
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt-br" lang="pt-br" dir="ltr" >
+
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta charset="utf-8">
+    <!--[if lt IE 7]><html class="no-js ie6"><![endif]-->
+    <!--[if IE 7]><html class="no-js ie7"><![endif]-->
+    <!--[if IE 8]><html class="no-js ie8"><![endif]-->
+    <!--[if gt IE 8]><!--><html class="no-js"><!--<![endif]-->
+
+<title>Tribunal de Justiça do Estado da Bahia</title>
+<head>
+
+<script src="/templates/beez_20/javascript/jquery-1.8.3.js"></script>
+<script src="/templates/beez_20/javascript/jquery-ui.js"></script>
+<script src="../templates/beez_20/javascript/jquery.easing.1.3.js"></script>
+<script src="../templates/beez_20/javascript/liteaccordion.jquery.js"></script>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <meta name="keywords" content="TJBA, Tribunal de Justiça da Bahia, Tribunal de Justiça da Ba, TJBA.BA, tj.ba.gov, justiça, tjba, tjba.jus, judiciário, portal da justiça bahia, justiça bahia, baiana, legislação, trabalho, portal do tribunal, estado da bahia, bahia, salvador,fórum, ruy barbosa, ruy, barbosa, fórum ruy barbosa ...." />
+  <meta name="description" content="Portal do Tribunal de Justiça do Estado da Bahia" />
+  <meta name="generator" content="Joomla! - Open Source Content Management" />
+  <title>Tribunal de Justiça do Estado da Bahia - Coordenadoria da Mulher</title>
+  <link href="/templates/beez_20/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+  <link href="http://www5.tjba.jus.br/index.php?option=com_search&amp;format=opensearch" rel="search" title="Buscar Tribunal de Justiça do Estado da Bahia" type="application/opensearchdescription+xml" />
+  <link rel="stylesheet" href="/templates/system/css/system.css" type="text/css" />
+  <link rel="stylesheet" href="/templates/beez_20/css/template.css" type="text/css" media="screen,projection"  />
+  <link rel="stylesheet" href="/templates/beez_20/css/position.css" type="text/css" media="screen,projection"  />
+  <link rel="stylesheet" href="/templates/beez_20/css/layout.css" type="text/css" media="screen,projection"  />
+  <link rel="stylesheet" href="/templates/beez_20/css/print.css" type="text/css" media="print"  />
+  <link rel="stylesheet" href="/templates/beez_20/css/general.css" type="text/css" />
+  <link rel="stylesheet" href="templates/beez_20/css/personal.css" type="text/css" />
+  <link rel="stylesheet" href="http://www5.tjba.jus.br//modules/mod_accordeonck/assets/css/liteaccordion.css" type="text/css" />
+  <style type="text/css">
+#accordeonck63418 li a.toggler { background: url(http://www5.tjba.jus.br/modules/mod_accordeonck/assets/plus.png) right center no-repeat !important; }
+	#accordeonck63418 li a.toggler.open { background: url(http://www5.tjba.jus.br/modules/mod_accordeonck/assets/minus.png) right center no-repeat !important; }#accordeonck63418 li ul li ul li ul { border:none !important; padding-top:0px !important; padding-bottom:0px !important; }#accordeonck63418 { padding: 5px;background: #F0F0F0;background: -moz-linear-gradient(top,  #F0F0F0 0%, #E3E3E3 100%);background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#F0F0F0), color-stop(100%,#E3E3E3)); background: -webkit-linear-gradient(top,  #F0F0F0 0%,#E3E3E3 100%);background: -o-linear-gradient(top,  #F0F0F0 0%,#E3E3E3 100%);background: -ms-linear-gradient(top,  #F0F0F0 0%,#E3E3E3 100%);background: linear-gradient(top,  #F0F0F0 0%,#E3E3E3 100%); filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#F0F0F0', endColorstr='#E3E3E3',GradientType=0 );-moz-border-radius: 5px 5px 5px 5px;-webkit-border-radius: 5px 5px 5px 5px;border-radius: 5px 5px 5px 5px;-moz-box-shadow: 0px 0px 3px 0px #444444;-webkit-box-shadow: 0px 0px 3px 0px #444444;box-shadow: 0px 0px 3px 0px #444444;border: #EFEFEF 1px solid; } #accordeonck63418 li.level1 { -moz-border-radius: 0px 0px 0px 0px;-webkit-border-radius: 0px 0px 0px 0px;border-radius: 0px 0px 0px 0px; } #accordeonck63418 li.level1 > a { font-size: 12px; } #accordeonck63418 li.level1 > a:hover {  } #accordeonck63418 li.level1 > a span.accordeonckdesc { font-size: 10px; } #accordeonck63418 li.level2 { -moz-border-radius: 0px 0px 0px 0px;-webkit-border-radius: 0px 0px 0px 0px;border-radius: 0px 0px 0px 0px; } #accordeonck63418 li.level2 > a { font-size: 12px; } #accordeonck63418 li.level2 > a:hover {  } #accordeonck63418 li.level2 > a span.accordeonckdesc { font-size: 10px; } #accordeonck63418 li.level3 { -moz-border-radius: 0px 0px 0px 0px;-webkit-border-radius: 0px 0px 0px 0px;border-radius: 0px 0px 0px 0px; } #accordeonck63418 li.level3 a { font-size: 12px; } #accordeonck63418 li.level3 a:hover {  } #accordeonck63418 li.level3 a span.accordeonckdesc { font-size: 10px; } 
+  </style>
+  <script src="/media/system/js/mootools-core.js" type="text/javascript"></script>
+  <script src="/media/system/js/core.js" type="text/javascript"></script>
+  <script src="/media/system/js/caption.js" type="text/javascript"></script>
+  <script src="/media/system/js/mootools-more.js" type="text/javascript"></script>
+  <script src="http://www5.tjba.jus.br/modules/mod_accordeonck/assets/mod_accordeonck.js" type="text/javascript"></script>
+  <script type="text/javascript">
+window.addEvent('load', function() {
+				new JCaption('img.caption');
+			});
+  </script>
+
+
+<!--[if lte IE 6]>
+<link href="/templates/beez_20/css/ieonly.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+#line {
+  width:98% ;
+}
+.logoheader {
+  height:200px;
+}
+#header ul.menu {
+  display:block !important;
+  width:98.2% ;
+}
+</style>
+<![endif]-->
+
+<!--[if IE 7]>
+<link href="/templates/beez_20/css/ie7only.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-38682484-1']);
+  _gaq.push(['_setDomainName', 'tjba.jus.br']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+
+<style>
+.ui-widget-overlay {
+background: #000000 50% 50% repeat-x;
+opacity: .7;
+filter: Alpha(Opacity=30);
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+}
+
+.ui-front {
+z-index: 1000;
+}
+
+#aviso_saj_modal{
+position: absolute;
+height: auto;
+width: 585px;
+top: 103px;
+left: 140.5px;
+display: block;
+}
+
+
+#aviso_saj_modal {
+border: 1px solid #aaaaaa;
+background: #ffffff 50% 50% repeat-x;
+color: #222222 !important;
+padding-bottom: 10px;
+}
+
+#aviso_saj_modal .ui-state-default {
+border: 1px solid #d3d3d3;
+background: #e6e6e6 50% 50% repeat-x;
+font-weight: normal;
+color: #555555 !important;
+}
+#aviso_saj_modal .ui-dialog .ui-dialog-buttonpane button {
+margin: .5em .4em .5em 0;
+cursor: pointer;
+}
+#aviso_saj_modal .ui-button-text-only .ui-button-text {
+padding: 0.2em 0.5em;
+}
+#aviso_saj_modal .ui-button .ui-button-text {
+display: block;
+line-height: normal;
+cursor: pointer;
+color: #555555 !important;
+}
+
+#aviso_saj_modal .ui-button .ui-button-text:hover {
+  color: #212121 !important;
+}
+
+
+#aviso_saj_modal .ui-state-default:hover {
+border: 1px solid #999999;
+background: #dadada 50% 50% repeat-x;
+font-weight: normal;
+color: #212121 !important;
+}
+
+.diario_justica_eletronico{
+  left: -327px !important;
+}
+
+.banner-home img{
+  width: 100%;
+}
+.banner-home-img img{
+    width: 150px;
+    height: 55px;
+}
+.banner-home-img2 img{
+    height: 55px;
+}
+.banner-home .banner-home-1{
+  float: left;
+  width: 16%;
+}
+.banner-home .banner-home-2{
+  float: left;
+  width: 16%;
+}
+.banner-home .banner-home-3{
+  float: left;
+  width: 16%;
+}
+.banner-home .banner-home-4{
+  float: left;
+  width: 16%;
+}
+.banner-home .banner-home-5{
+  float: left;
+  width: 36%;
+} 
+#meioBase{
+  clear: both;
+}
+#meioLeft, #meioRight{
+  margin-bottom: 30px;
+}
+.texto-aviso-importante p{
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.aviso-importante > h2{
+    color: #002858 !important;
+}
+  
+.menutopo .toplinks{
+  background: none; 
+  background-color: #00508c !important; 
+  border-radius: 13px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  font-size: 12px;
+}
+.menutopo .toplinks:hover{
+  background: none; 
+  background-color: #c12726 !important; 
+}
+.width-contato{
+  width: 75px;
+}
+.width-ouvidoria{
+  width: 80px;
+}
+.width-corregedorias{
+  width: 110px;
+}
+.width-transferencia{
+  width: 110px;
+}
+</style>
+
+</head>
+
+<body id="bd">
+  <div id="bg_aviso_saj_modal" class="ui-widget-overlay ui-front" style="display:none;"></div>
+  <div id="aviso_saj_modal" title="Aviso" class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-draggable ui-resizable" style="display:none;">
+    <img src="images/aviso_saj_modal.jpg" style="margin-bottom: 10px; margin-top: 10px;"/>
+    <div id="js-fechar_modal" type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false" style="float: right; margin-right: 5px; margin-left: 13px;"><span class="ui-button-text">Fechar</span></div>
+
+    <div id="js-ir_site" type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false" style="float: right;">
+      <a id="js-link_ir_site" href="" target="_blank" style="text-decoration: none;">
+      <span class="ui-button-text">Ir para o E-SAJ</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    jQuery(document).ready(function(){
+
+      jQuery("#accordion_menu li.top_adv").find("a:contains(Consulta Processual SAJ), a:contains(Peticionamento Eletrônico)").click(function(){
+        var href = jQuery(this).attr('href');
+        var largura_tela = jQuery(window).width()/2;
+        var largura_modal = jQuery('#aviso_saj_modal').width()/2;
+
+        if(href == undefined){ href = jQuery(this).data('href'); }
+
+        jQuery(this).css('cursor', 'pointer').removeAttr('href target');
+
+        if(href != undefined){
+          jQuery(this).data('href', href);
+        }
+
+        jQuery("#aviso_saj_modal").css('left', largura_tela-largura_modal).find('#js-link_ir_site').attr('href', href);
+        jQuery("#bg_aviso_saj_modal, #aviso_saj_modal").show();
+      });
+
+      jQuery("#js-ir_site, #js-fechar_modal").click(function(){
+        jQuery("#bg_aviso_saj_modal, #aviso_saj_modal").hide();
+      });
+    });
+  </script>
+
+  <div class="geral" >
+      <!-- TOPO DO SITE  -->
+          <div class="topo">
+            <div class="menutopo" >
+              <div class="moduletable_menu">          
+                <ul class="menu_topo">
+                  <li class=""><a class="toplinks" href="http://www.tjba.jus.br/primeiravice/" target="_blank">1° Vice-Presidência</a></li>
+                  <li class="item-467">
+                    <a class="toplinks width-corregedorias" href="http://www5.tjba.jus.br/corregedoria/" target="_blank">Corregedorias</a>
+                  </li>
+                  <li class="item-2">
+                    <a class="toplinks width-ouvidoria" href="/index.php?option=com_wrapper&amp;view=wrapper&amp;Itemid=2">Ouvidoria</a>
+                  </li>
+                  <li class="item-1067">
+                    <a class="toplinks width-contato" href="http://www5.tjba.jus.br/index.php?option=com_content&amp;view=article&amp;id=91115&amp;Itemid=1005">Contato</a>
+                  </li>
+                  <li class="item-804">
+                    <a class="toplinks width-transferencia" href="/index.php?option=com_content&amp;view=article&amp;id=92489&amp;Itemid=804">Transparência</a>
+                  </li>
+                  <li class="item-951">
+                    <a href="/index.php?option=com_wrapper&amp;view=wrapper&amp;Itemid=951"><img src="images/banners/pixel.gif" alt="Serviço de Informações ao Cidadão (SIC)"></a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="logo">              <div class="bannergroup_logo_portal">
+
+	<div class="banneritem">
+																																																															<a
+							href="/index.php?option=com_banners&amp;task=click&amp;id=9"
+							title="Marca">
+							<img
+								src="http://www5.tjba.jus.br/images/banners/logotjba.png"
+								alt="Marca"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+</div>
+</div>
+            <div class="menu_horizontal">
+              <div class="menuhorizontal">      		<div class="moduletable">
+							<style type="text/css">
+			@import url(http://fonts.googleapis.com/css?family=Oswald:400,700,300);
+			#navigation {
+			  clear: both;
+			  display: block;
+			  float: left;
+			  height: 60px;
+			  left: -550px;
+			  margin-bottom: 0 !important;
+			  margin-left: auto !important;
+			  margin-right: auto !important;
+			  margin-top: -60px;
+			  position: relative;
+			  top: -25px;
+			  width: 475px;
+			  z-index: 202;
+			}
+
+			
+			}
+
+			#menu {
+			    position: relative;
+			    width: 475px;
+			    height: 43px;
+			    top: 2px;
+
+			}
+
+			#menu ul {
+			    padding: 0;
+			    margin: 0;
+			    list-style-type: none;
+			    position: relative;
+			    left: 99px;
+			    top: -3px;
+			}
+
+			#menu ul li {
+				/*background-color: #025b9d;*/
+			    display: inline;
+			    float: left;
+			    margin: 0;
+			    padding: 18px 22px;
+			    position: relative;
+			    top: -7px;
+			}
+
+			#menu ul li:hover {
+				margin: 0;
+			    padding: 18px 22px;
+			    position: relative;	
+			}
+
+			#menu ul li a {
+			    display: block;
+			    font-family:'Oswald', 'oswaldbook', sans-serif;
+			    font-size: 17px;
+			    font-weight: normal;
+			    text-decoration: none;
+			    color: #FFF;
+			    text-transform: uppercase;
+			}
+
+			#menu ul li.menu_id a:hover {
+	
+			}
+
+			#menu ul li.menu_id:hover {
+			    background-color: #002e50;
+			    /*padding: 12px 22px; !important;*/
+			}
+
+			#menu ul li.menu_id.active {
+			    background-color: #002e50;
+			    /*padding: 12px 22px; !important;*/
+			    height: 30px;
+    
+
+			}
+
+			#menu ul li ul li:hover {
+			    background-color: none !important;
+			    border: none !important;
+			    padding: 0;
+			    margin: 0;
+			}
+
+			#menu ul li ul {
+				background-color: #002e50;	
+				border-bottom: 8px solid #025b9d !important;
+			    border-width: 1px;
+			    display: none;
+			    left: 0;
+			    /*padding: 20px 20px 10px;*/
+			    position: absolute;
+			    top: 53px;
+			    height: 261px;
+			    width: 915px;
+			    
+			}
+
+			.seletor_consulta {
+				position: relative;
+			    left: -125px !important;
+			   
+			}
+
+			.seletor_diario {
+				position: relative;
+			    left: -331px !important;
+			}
+
+
+			.m_div_r {
+			    margin: 0 28px 10px 0 !important; 
+			    cursor: default;
+			    background-image: url('/modules/mod_menu/tmpl/assets/images/pedacobrasao.jpg') !important;
+				background-position: 7px 5px;
+				background-repeat: no-repeat;
+			}
+
+			#menu ul li ul li {
+			    float: left;
+			    margin: 0 0 10px 0;
+			    padding: 0;
+			    width: 913px;
+			    min-height: 125px;
+			}
+
+			#menu ul li ul li a {
+			    float: none;
+			    font-size: 14px;
+			    padding: 10px;
+			    border-bottom: 1px dotted #CCC;
+			    font-family: 'DINTBoldTr';
+			}
+
+			#menu ul li ul li a:hover {
+			    background-color: #f7f7f7;
+			}
+
+			#menu ul li ul li div {
+			    font: normal 12px Tahoma, Geneva, sans-serif;
+			    padding: 10px 0 0 0;
+			}
+
+			#menu ul li ul li div a {
+			    border: medium none;
+			    display: inline;
+			    font-family: Tahoma;
+			    font-size: 12px;
+			    margin: 0;
+			    padding: 0;
+			}
+			#seletor_consulta iframe {
+				width: 340px;
+				float: left;
+				height: 211px;
+				border: 0;
+				margin: 55px 0 0 25px;
+			}
+			#seletor_diario > li > iframe {
+				width: 340px;
+				float: left;
+				height: 211px;
+				border: 0;
+				margin: 45px 0 0 25px;
+			}
+
+			#seletor_diario img {
+
+			}
+
+			#seletor_diario .caixaimagem {
+				float: left;
+				position: relative;
+				top: 50px;
+				margin-left: 80px;
+				border-left: solid thin #014478;
+				cursor: default;
+				padding-left: 35px;
+				height: 100%;
+				width: 390px;
+			}
+			#seletor_consulta .caixaimagem img {
+
+			}
+			#seletor_consulta .caixaimagem {
+				float: left;
+				position: relative;
+				top: 20px;
+				margin-left: 80px;
+				border-left: solid thin #014478;
+				cursor: default;
+				padding-left: 25px;
+			}
+			.edicaovigente {
+				 /* overflow: hidden;
+				z-index: 100;
+				position: relative;
+				width: 212px;
+				height: 39px;
+				left: 113px;
+				top: -43px; */
+				overflow: hidden;
+				z-index: 100;
+				position: relative;
+				width: 396px;
+				height: 240px;
+				left: 0;
+				top: -33px;
+				
+			}
+			#processo_1{
+				cursor: pointer;
+			}
+		</style>
+		<div id="navigation">
+	        <div id="menu">
+	            <ul>
+	            			                <li class="menu_id">
+		                	<a seletor-data="seletor_consulta" href="javascript: void(0);">CONSULTA PROCESSUAL</a>
+		                </li>
+	                		                <li class="menu_id">
+		                	<a seletor-data="seletor_diario" href="javascript: void(0);">DIÁRIO DA JUSTIÇA ELETRÔNICO</a>
+		                </li>
+	                		                <li class="menu_id">
+		                	<a seletor-data="Pje" href="javascript: void(0);">PJe</a>
+		                </li>
+	                		        </ul>
+			</div>
+		</div>
+
+		<ul class ="contMenuConsultaDiario seletor_consulta" id="seletor_consulta" style="display: none;">
+		    <li class="m_div_r">
+		    	<iframe frameborder="0" style="overflow: hidden;" scrolling="no" data-src="http://www2.tjba.jus.br/consultaprocessual/consulta.wsp"></iframe><!-- http://www2.tjba.jus.br/consultaprocessual/consulta.wsp  -->
+		    	<div class="caixaimagem"><img id="mapconsulta" src="/modules/mod_menu/tmpl/assets/images/consulta.jpg" usemap="#mapconsulta" border="0" width="441" height="238" alt="" /></div>
+				<map id="_mapconsulta" name="mapconsulta">
+					<area id='processo_1' shape="rect" coords="74,87,361,134" href="http://esaj.tjba.jus.br/cpopg/open.do" alt="" title="" target="_blank" />
+					<area id='processo_2' shape="rect" coords="73,148,360,195" href="http://esaj.tjba.jus.br/cpo/sg/open.do" alt="" title="" target="_blank" style="cursor: pointer; cursor: hand;" />
+				</map>
+		    </li>
+		</ul>
+
+		<ul class ="contMenuConsultaDiario seletor_diario" id="seletor_diario" style="display: none;">
+		    <li class="m_div_r">
+		    	<iframe frameborder="0" style="overflow: hidden;" scrolling="no" data-src="http://www2.tjba.jus.br/diario/internet/lista_diarios.wsp"></iframe><!-- http://www2.tjba.jus.br/diario/internet/lista_diarios.wsp -->
+				<div class="caixaimagem">
+				<!--	<img id="mapconsulta" src="/modules/mod_menu/tmpl/assets/images/diario_dia.jpg" border="0" width="390" height="170" alt="" /> -->
+					<iframe class="edicaovigente" frameborder="0" style="overflow: hidden;" scrolling="no" data-src=" http://www2.tjba.jus.br/diario/internet/diario_vigente.wsp "></iframe><!-- http://loki.tj.ba.gov.br:8081/diario/internet/diario_vigente.wsp -->
+				</div>
+		    </li>
+		</ul>
+
+		<script type="text/javascript">
+			$(document).ready(function(){
+            
+
+				$('.contMenuConsultaDiario').each(function(){
+					$('a[seletor-data="'+$(this).attr('id')+'"]').append($(this));
+				});
+
+
+	            $("#menu ul li.menu_id").hover(function(){
+	                $(this).addClass("active");
+	                $(this).find("ul").css("display", "block");
+	            },
+	            function(){
+	                $(this).removeClass("active");
+	                $(this).find("ul").css("display", "none");
+	            });
+
+				hoverProcessos('processo_1', 'consulta_ov1.jpg');
+				hoverProcessos('processo_2', 'consulta_ov2.jpg');
+				
+				$("iframe").each(function(){
+					$(this).attr('src',$(this).attr('data-src'));
+				});
+        	});
+			
+			function hoverProcessos(processo_id, nome_imagem){
+				$("#"+processo_id).hover(function(){
+					$(this).parents("li.m_div_r:eq(0)").find('img').attr('src', '/modules/mod_menu/tmpl/assets/images/'+nome_imagem);
+				}, function(){
+					$(this).parents("li.m_div_r:eq(0)").find('img').attr('src', '/modules/mod_menu/tmpl/assets/images/consulta.jpg');
+				});
+			}
+		</script>
+		</div>
+	</div>
+              <div class="busca">            <form action="/index.php" method="post">
+	<div class="search_busca">
+		<label for="mod-search-searchword">Buscar...</label><input name="searchword" id="mod-search-searchword" maxlength="20"  class="inputbox_busca" type="text" size="25" value="O que você procura?"  onblur="if (this.value=='') this.value='O que você procura?';" onfocus="if (this.value=='O que você procura?') this.value='';" /><input type="submit" value=" " class="button_busca" onclick="this.form.searchword.focus();"/>	<input type="hidden" name="task" value="search" />
+	<input type="hidden" name="option" value="com_search" />
+	<input type="hidden" name="Itemid" value="1054" />
+	</div>
+</form>
+</div>
+            </div>
+
+          </div>
+      <!-- END  TOPO DO SITE  -->
+
+    <div class="conteiner">
+        <div id="mcdagua"></div>
+        <div class="clr"></div>
+        <div class="sidebar" >          </div>
+        <!-- CENTRO -->
+
+                <div id="menuAccordion">
+
+
+    <script type="text/javascript" src="/modules/mod_accordeonck/assets/js/jquery.cycle.js"></script>
+    <link href="/modules/mod_accordeonck/assets/css/menu_interno.css" rel="stylesheet" type="text/css">
+    <script>
+      jQuery(document).ready(function(){
+        hoverMenuInterno();
+        ajustarTooltip();
+        iniciarCycleMenuInterno();  
+        //$(".tooltip:eq(0), #menu_slide ul").show()      
+      });
+
+      function hoverMenuInterno(){
+        $("#menu2 > li").hover(function(){
+                  $(this).addClass("active");
+                  $(this).find("ul").css("display", "block");
+              },
+              function(){
+                  $(this).removeClass("active");
+                  $(this).find("ul").css("display", "none");
+              });
+      }
+
+      function ajustarTooltip(){
+        var posicao = 0;
+
+        $("#menu2 > li").each(function(index){
+          if(index != 0){
+            posicao = $(this).offset().left;
+
+            //$(this).find('> ul').offset({left: 380-posicao});
+          }
+        });       
+      }
+
+      function iniciarCycleMenuInterno(){
+          $("div[id='menu_slide']").each(function(index){
+            $(this).cycle({
+               fx:     'scrollHorz',
+               speed:  500,
+               timeout: 0,
+               next:   '#next_'+index,
+               prev:   '#prev_'+index,
+               height: 283,
+               width: 632,
+               after: onAfter,
+			   cleartypeNoBg: true
+           });
+          });
+      }
+
+      function onAfter(curr, next, opts) {
+         var index = opts.currSlide;
+         $(opts.prev)[index == 0 ? 'hide' : 'show']();
+         $(opts.next)[index == opts.slideCount - 1 ? 'hide' : 'show']();
+      }
+
+
+
+
+    </script>
+
+    <div id="center">
+      <ul id="menu2">
+                    <li id="cidadao">
+              <a href="/index.php?option=com_content&amp;view=article&amp;id=92532&amp;Itemid=600"></a>
+
+              <ul class="tooltipa">
+                  <li class="tooltip_generico cidadao_tooltip">
+                    <a class='botao_anterior botao_controle_cycle' id="prev_0" href="#">Prev</a>
+                    <a class='botao_proximo botao_controle_cycle' id="next_0" href="#">Next</a>
+                    <div id='menu_slide'>
+                                                                    <div>
+                          <ul class='item_menu'>
+                                            <li><a href="http://www2.tjba.jus.br/consultaprocessual/index.wsp" target="_blank" >Consulta Processual Saipro</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;layout=beez_20:avisoimportante&amp;id=96602&amp;Itemid=967" target="_blank" >Consulta Processual SAJ</a></li>
+                                                                  <li><a href="https://projudi.tjba.jus.br/projudi/" target="_blank" >Projudi</a></li>
+                                                                  <li><a href="http://pje.tjba.jus.br" target="_blank" >PJe</a></li>
+                                                                  <li><a href="http://eselo.tjba.jus.br/" target="_blank" >DAJE Eletrônico</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=810000" target="_blank" >Certidão Judicial</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92488&amp;Itemid=744"  >Plantões</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77643&amp;Itemid=652"  >Precatórios</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77561&amp;Itemid=662"  >Abertura e Reconhecimento de Firmas</a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/centralagendamento/cidadao/pesquisar_solicitante.wsp" target="_blank" >Agendamento de Queixa Juizado</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=13" target="_blank" >Atas de Registro de Preço</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77652&amp;Itemid=663"  >Autenticação de Documentos</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77647&amp;Itemid=664"  >Autorização de Viagens</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/conciliacao/index.php?option=com_content&view=article&id=5&Itemid=7" target="_blank" >Balcão de Justiça e Cidadania</a></li>
+                                                                  <li><a href="http://www.tjba.jus.br/biblioteca" target="_blank" >Biblioteca</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92483&amp;Itemid=711"  >Cartórios Extrajudiciais</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92708&amp;Itemid=682" target="_blank" >Casa de Justiça e Cidadania</a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/centralagendamento/cidadao/pesquisar_solicitante.wsp" target="_blank" >Central de Agendamento</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77646&amp;Itemid=665"  >Certidão Extrajudicial</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92522&amp;Itemid=994"  >Concurso</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/diario/internet/pesquisar.wsp" target="_blank" >Consultar DJE</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=9" target="_blank" >Decreto Judiciário</a></li>
+                                                                  <li><a href="http://www.bb.com.br/portalbb/page83,112,4099,15,0,1,3.bb?codigoMenu=853&codigoNoticia=2665&codigoRet=1461&bread=3" target="_blank" >Depósitos Judiciais</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=11" target="_blank" >Editais da Presidência</a></li>
+                                                                      </ul>
+                                                        </div>
+                              <div>
+                                <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77645&amp;Itemid=667"  >Escrituras</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/infanciaejuventude/" target="_blank" >Infância e Juventude</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91796&amp;Itemid=978"  >Juiz de Cooperação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77650&amp;Itemid=669"  >Juizados Especiais</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=93640"  >Jurisprudência</a></li>
+                                                                  <li><a href="http://www.cnj.jus.br/corregedoria/justica_aberta/?d=consulta&a=consulta&f=formIndex" target="_blank" >Justiça Aberta</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77648&amp;Itemid=670" target="_blank" >Leilões Judiciais</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=94423&amp;Itemid=760"  >Licitação</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=14334&amp;Itemid=887"  >Links Úteis</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91115&amp;Itemid=706" target="_blank" >Listas de Telefones</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77649&amp;Itemid=671" target="_blank" >Numeração Única de Processos Judiciais</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92903&amp;Itemid=1016"  >Pai Presente</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=10" target="_blank" >Portaria</a></li>
+                                                                  <li><a href="https://www.licitacoes-e.com.br/aop/index.jsp?codSite=63378&url=www.tj.ba.gov.br" target="_blank" >Pregão Eletrônico</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77644&amp;Itemid=672"  >Procuração</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91955&amp;Itemid=780"  >Pronunciamentos Técnicos da Fiscalização </a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77563&amp;Itemid=675"  >Protesto</a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/protocolo_site/consultas/pesquisaavancada.wsp" target="_blank" >Protocolo Administrativo</a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/push/index.wsp" target="_blank" >Push</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/cposg/pcpoOrgaosJulgadores.jsp" target="_blank" >Sessão de Julgamento</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=93362&amp;Itemid=674" target="_blank" >Tabela de Emolumentos</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=93606&amp;Itemid=1050"  >Cadastro de Peritos</a></li>
+                                                                  <li><a href="https://www2.tjba.jus.br/erp-portal/login.xhtml" target="_blank" >Push (Novo)</a></li>
+                                          </div>
+                  </li>
+              </ul>
+            </li>
+                    <li id="advogado">
+              <a href="/index.php?option=com_content&amp;view=article&amp;id=92537&amp;Itemid=601"></a>
+
+              <ul class="tooltipa">
+                  <li class="tooltip_generico advogado_tooltip">
+                    <a class='botao_anterior botao_controle_cycle' id="prev_1" href="#">Prev</a>
+                    <a class='botao_proximo botao_controle_cycle' id="next_1" href="#">Next</a>
+                    <div id='menu_slide'>
+                                                                    <div>
+                          <ul class='item_menu'>
+                                            <li><a href="/index.php?option=com_wrapper&amp;view=wrapper&amp;Itemid=1047"  title="Avisos de Indisponibilidade de Sistemas">Avisos de Indisponibilidade de Sistemas</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;layout=beez_20:avisoimportante&amp;id=96602&amp;Itemid=968"  >Consulta Processual SAJ</a></li>
+                                                                  <li><a href="https://projudi.tjba.jus.br/projudi/" target="_blank" >Projudi</a></li>
+                                                                  <li><a href="http://pje.tjba.jus.br" target="_blank" >PJe</a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/centralagendamento/cidadao/pesquisar_solicitante.wsp" target="_blank" >Agendamento Atendimento Presencial PJe</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=93640"  >Jurisprudência</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=810000" target="_blank" >Certidão Judicial</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=920100" target="_blank" >Conferência de Documento Digital</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=640000" target="_blank" >Intimações e Citações</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=820100" target="_blank" >Peticionamento Eletrônico</a></li>
+                                                                  <li><a href="http://www.tjba.jus.br/biblioteca" target="_blank" >Biblioteca</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92522&amp;Itemid=881"  >Concurso</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/diario/internet/pesquisar.wsp" target="_blank" >Consultar DJE</a></li>
+                                                                  <li><a href="http://eselo.tjba.jus.br/index.faces" target="_blank" >DAJE Eletrônico</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=9" target="_blank" >Decreto Judiciário</a></li>
+                                                                  <li><a href="http://www.bb.com.br/portalbb/page83,112,4099,15,0,1,3.bb?codigoMenu=853&codigoNoticia=2665&codigoRet=1461&bread=3" target="_blank" >Depósitos Judiciais</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=11" target="_blank" >Editais da Presidência</a></li>
+                                                                  <li><a href="https://vep.tjba.jus.br/VEPCNJ/" target="_blank" >Execuções Penais</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91796&amp;Itemid=977"  >Juiz de Cooperação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77650&amp;Itemid=832"  >Juizados Especiais</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/jurisprudencianet/index.wsp" target="_blank" >Jurisprudência Turmas Recursais</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92530&amp;Itemid=862"  >Legislação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=94423&amp;Itemid=761"  >Licitação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=14334&amp;Itemid=661"  >Links Úteis</a></li>
+                                                                      </ul>
+                                                        </div>
+                              <div>
+                                <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91115&amp;Itemid=740"  >Listas de Telefones</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77649&amp;Itemid=834"  >Numeração Única de Processos Judiciais</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=12" target="_blank" >PAD</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92488&amp;Itemid=750"  >Plantões</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=10" target="_blank" >Portaria</a></li>
+                                                                  <li><a href="https://www.licitacoes-e.com.br/aop/index.jsp?codSite=63378&url=www.tj.ba.gov.br" target="_blank" >Pregão Eletrônico</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91955&amp;Itemid=867"  >Pronunciamentos Técnicos da Fiscalização</a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/push/index.wsp" target="_blank" >Push</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92526&amp;Itemid=869"  >Resolução</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92099&amp;Itemid=745"  >SECOMGE</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/cposg/pcpoOrgaosJulgadores.jsp" target="_blank" >Sessão de Julgamento</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/consultaprocessual/autentica.wsp" target="_blank" >Consulta Processual Saipro</a></li>
+                                                                  <li><a href="https://www2.tjba.jus.br/erp-portal/login.xhtml" target="_blank" >Push (Novo)</a></li>
+                                          </div>
+                  </li>
+              </ul>
+            </li>
+                    <li id="magistrado">
+              <a href="/index.php?option=com_content&amp;view=article&amp;id=92534&amp;Itemid=599"></a>
+
+              <ul class="tooltipa">
+                  <li class="tooltip_generico magistrado_tooltip">
+                    <a class='botao_anterior botao_controle_cycle' id="prev_2" href="#">Prev</a>
+                    <a class='botao_proximo botao_controle_cycle' id="next_2" href="#">Next</a>
+                    <div id='menu_slide'>
+                                                                    <div>
+                          <ul class='item_menu'>
+                                            <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92575&amp;Itemid=896"  >Composição Atual</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=14330&amp;Itemid=758"  >Lista de Antiguidade</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=14329&amp;Itemid=759"  >Lista de Substituição</a></li>
+                                                                  <li><a href="https://www.tjba.jus.br/seg/login?sistema=HAB" target="_blank" >Habilitação de Magistrados</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/cposg/pcpoOrgaosJulgadores.jsp" target="_blank" >Sessão de Julgamento</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=90834&amp;Itemid=628"  >Infojud</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=90835&amp;Itemid=629"  >Infoseg</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=90836&amp;Itemid=644"  >Renajud</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_wrapper&amp;view=wrapper&amp;Itemid=1040" target="_blank" title="Acórdãos e Resoluções do CONSEF">Acórdãos e Resoluções do CONSEF</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=90837&amp;Itemid=604"  >Bacenjud</a></li>
+                                                                  <li><a href="http://www.tjba.jus.br/biblioteca" target="_blank" >Biblioteca</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92576&amp;Itemid=992"  >Certificação Digital</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92522&amp;Itemid=898"  >Concurso</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=920100" target="_blank" >Conferência de Documento Digital</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/consultaprocessual/autentica.wsp" target="_blank" >Consulta Processual Saipro</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=190100" target="_blank" >Consulta Processual SAJ</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://pje.tjba.jus.br" target="_blank" >PJe</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/diario/internet/pesquisar.wsp" target="_blank" >Consultar DJE</a></li>
+                                                                  <li><a href="http://eselo.tjba.jus.br/index.faces" target="_blank" >DAJE Eletrônico</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=9" target="_blank" >Decreto Judiciário</a></li>
+                                                                  <li><a href="https://www2.tjba.jus.br/diarias/pagesDefault/loginRhnet.iface"  >Diárias</a></li>
+                                                                  <li><a href="https://govbahia.consiglog.com.br/tjba/" target="_blank" >ConsigLog</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=11" target="_blank" >Editais da Presidência</a></li>
+                                                                  <li><a href="https://vep.tjba.jus.br/VEPCNJ/" target="_blank" >Execuções Penais</a></li>
+                                                                      </ul>
+                                                        </div>
+                              <div>
+                                <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92607&amp;Itemid=1008"  >Formulários</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=92639&catid=79"  >Gestão Documental</a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/gruposentenca/index.wsp" target="_blank" >Grupo de Sentença</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91796&amp;Itemid=974"  >Juiz de Cooperação</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=93640"  >Jurisprudência</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/jurisprudencianet/index.wsp" target="_blank" >Jurisprudência Turmas Recursais</a></li>
+                                                                  <li><a href="http://www.cnj.jus.br/corregedoria/justica_aberta/?d=consulta&a=consulta&f=formIndex" target="_blank" >Justiça Aberta</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92530&amp;Itemid=906"  >Legislação</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92527&amp;Itemid=864"  >Licitação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=14334&amp;Itemid=908"  >Links Úteis</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91115&amp;Itemid=741"  >Listas de Telefones</a></li>
+                                                                  <li><a href="https://malotedg.tjba.jus.br/malotedigital/login.jsf" target="_blank" >Malote Digital</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92957&amp;Itemid=1024"  >Manuais</a></li>
+                                                                  <li><a href="http://www.cnj.jus.br/gestao-e-planejamento/metas" target="_blank" >Metas CNJ</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=14331&amp;Itemid=987"  >Movimentação de Carreira</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77649&amp;Itemid=912"  >Numeração Única de Processos Judiciais</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://www7.tjba.jus.br/ouvidoria_web/juiz/index.wsp" target="_blank" >Ouvidoria</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=12" target="_blank" >PAD</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=10" target="_blank" >Portaria</a></li>
+                                                                  <li><a href="https://projudi.tjba.jus.br/projudi/" target="_blank" >Projudi</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91955&amp;Itemid=782"  >Pronunciamentos Técnicos da Fiscalização </a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/protocolo_site/consultas/pesquisaavancada.wsp" target="_blank" >Protocolo Administrativo</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/diario/sistema/index.wsp" target="_blank" >Publicar DJE</a></li>
+                                                                  <li><a href="images/pdf/regimento_interno_atualizado_em_040717.pdf" target="_blank" >Regimento Interno</a></li>
+                                                                      </ul>
+                                                        </div>
+                              <div>
+                                <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77657&amp;Itemid=995"  >Relação de Magistrados</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92526&amp;Itemid=916"  >Resolução</a></li>
+                                                                  <li><a href="https://www2.tjba.jus.br/rhnet/login.iface" target="_blank" >RH Net</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/linksinternos/links_internos.html" target="_blank" >Sistemas Internos</a></li>
+                                                                  <li><a href="http://www.superestagios.com.br/" target="_blank" >Super Estágios</a></li>
+                                                                  <li><a href="https://tjbamail.tjba.jus.br/" target="_blank" >TJBA Mail</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/unicorp/" target="_blank" >Unicorp</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=97200&amp;Itemid=1083"  >Cálculo de Distância</a></li>
+                                          </div>
+                  </li>
+              </ul>
+            </li>
+                    <li id="servidor">
+              <a href="/index.php?option=com_content&amp;view=article&amp;id=92535&amp;Itemid=602"></a>
+
+              <ul class="tooltipa">
+                  <li class="tooltip_generico servidor_tooltip">
+                    <a class='botao_anterior botao_controle_cycle' id="prev_3" href="#">Prev</a>
+                    <a class='botao_proximo botao_controle_cycle' id="next_3" href="#">Next</a>
+                    <div id='menu_slide'>
+                                                                    <div>
+                          <ul class='item_menu'>
+                                            <li><a href="https://www2.tjba.jus.br/rhnet/login.iface" target="_blank" >RH Net</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92559&amp;Itemid=985"  >Orientações</a></li>
+                                                                  <li><a href="https://projudi.tjba.jus.br/projudi/" target="_blank" >Projudi</a></li>
+                                                                  <li><a href="http://centaurus.tj.ba.gov.br/sispat/"  >Pedido Online</a></li>
+                                                                  <li><a href="http://www7.tjba.jus.br/protocolo_site/consultas/pesquisaavancada.wsp" target="_blank" >Protocolo Administrativo</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/diario/sistema/index.wsp" target="_blank" >Publicar DJE</a></li>
+                                                                  <li><a href="https://www.tjba.jus.br/tjbamail"  >TJBA Mail</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=90837&amp;Itemid=879"  >Bacenjud</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://www5.tjba.jus.br/conciliacao/index.php?option=com_content&view=article&id=5&Itemid=7" target="_blank" >Balcão de Justiça e Cidadania</a></li>
+                                                                  <li><a href="http://www.tjba.jus.br/biblioteca" target="_blank" >Biblioteca</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92483&amp;Itemid=726"  >Cartórios Extrajudiciais</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92576&amp;Itemid=993"  >Certificação Digital</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=810000" target="_blank" >Certidão Judicial</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92575&amp;Itemid=996"  >Composição Atual</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/conciliacao/" target="_blank" >Conciliação</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=920100" target="_blank" >Conferência de Documento Digital</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://www2.tjba.jus.br/consultaprocessual/autentica.wsp" target="_blank" >Consulta Processual Saipro</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/esaj/portal.do?servico=190100" target="_blank" >Consulta Processual SAJ</a></li>
+                                                                  <li><a href="http://pje.tjba.jus.br" target="_blank" >PJe</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/diario/internet/pesquisar.wsp" target="_blank" >Consultar DJE</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=9" target="_blank" >Decreto Judiciário</a></li>
+                                                                  <li><a href="https://www2.tjba.jus.br/diarias/pagesDefault/loginRhnet.iface"  >Diárias</a></li>
+                                                                  <li><a href="images/pdf/documentos_posse_cargo_comissionado__juiz_leigo_conciliador_18062015.pdf" target="_blank" >Documentos para Posse</a></li>
+                                                                  <li><a href="https://govbahia.consiglog.com.br/tjba/" target="_blank" >ConsigLog</a></li>
+                                                                      </ul>
+                                                        </div>
+                              <div>
+                                <ul class="item_menu">
+                                                                      <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=11" target="_blank" >Editais da Presidência</a></li>
+                                                                  <li><a href="images/pdf/lei6677.pdf"  >Estatuto do Servidor</a></li>
+                                                                  <li><a href="https://vep.tjba.jus.br/VEPCNJ/" target="_blank" >Execuções Penais</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=92639&catid=79"  >Gestão Documental</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=90879" target="_blank" >Help Desk</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91796&amp;Itemid=975"  >Juiz de Cooperação</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=93640"  >Jurisprudência</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/jurisprudencianet/index.wsp" target="_blank" >Jurisprudência Turmas Recursais</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://www.cnj.jus.br/corregedoria/justica_aberta/?d=consulta&a=consulta&f=formIndex" target="_blank" >Justiça Aberta</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92530&amp;Itemid=861"  >Legislação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=14334&amp;Itemid=868"  >Links Úteis</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91115&amp;Itemid=981"  >Listas de Telefones</a></li>
+                                                                  <li><a href="https://malotedg.tjba.jus.br/malotedigital/login.jsf" target="_blank" >Malote Digital</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92957&amp;Itemid=1025"  >Manuais</a></li>
+                                                                  <li><a href="http://www.cnj.jus.br/gestao-e-planejamento/metas" target="_blank" >Metas CNJ</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=77649&amp;Itemid=872"  >Numeração Única de Processos Judiciais</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=12" target="_blank" >PAD</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=10" target="_blank" >Portaria</a></li>
+                                                                  <li><a href="https://www.licitacoes-e.com.br/aop/index.jsp?codSite=63378&url=www.tj.ba.gov.br" target="_blank" >Pregão Eletrônico</a></li>
+                                                                  <li><a href="http://ser.tjba.jus.br/"  >Programa SER</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91955&amp;Itemid=874"  >Pronunciamentos Técnicos da Fiscalização</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/sistema/login.wsp" target="_blank" >Publicar Conteúdo</a></li>
+                                                                  <li><a href="http://www2.tjba.jus.br/diario/sistema/index.wsp" target="_blank" >Publicar DJE</a></li>
+                                                                  <li><a href="images/pdf/regimento_interno_atualizado_em_040717.pdf" target="_blank" >Regimento Interno</a></li>
+                                                                      </ul>
+                                                        </div>
+                              <div>
+                                <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92526&amp;Itemid=875"  >Resolução</a></li>
+                                                                  <li><a href="https://www2.tjba.jus.br/scc/Login.jsp" target="_blank" >SCC</a></li>
+                                                                  <li><a href="https://www2.tjba.jus.br/selodigital/login" target="_blank" >Selo Digital</a></li>
+                                                                  <li><a href="http://esaj.tjba.jus.br/cposg/pcpoOrgaosJulgadores.jsp" target="_blank" >Sessão de Julgamento</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/linksinternos/links_internos.html" target="_blank" >Sistemas Internos</a></li>
+                                                                  <li><a href="http://www.superestagios.com.br/" target="_blank" >Super Estágios</a></li>
+                                                                  <li><a href="images/pdf/tabela_emolumentos_2013.pdf" target="_blank" >Tabela de Emolumentos</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/unicorp/" target="_blank" >Unicorp</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=90879&amp;Itemid=1069"  >Service Desk</a></li>
+                                          </div>
+                  </li>
+              </ul>
+            </li>
+                    <li id="administracao">
+              <a href="/index.php?option=com_content&amp;view=article&amp;id=92533&amp;Itemid=603"></a>
+
+              <ul class="tooltipa">
+                  <li class="tooltip_generico administracao_tooltip">
+                    <a class='botao_anterior botao_controle_cycle' id="prev_4" href="#">Prev</a>
+                    <a class='botao_proximo botao_controle_cycle' id="next_4" href="#">Next</a>
+                    <div id='menu_slide'>
+                                                                    <div>
+                          <ul class='item_menu'>
+                                            <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92530&amp;Itemid=915"  >Legislação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=95310&amp;Itemid=749"  >Processos de Trabalho</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=10" target="_blank" >Portaria</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=12" target="_blank" >PAD</a></li>
+                                                                  <li><a href="http://centaurus.tj.ba.gov.br/sispat/"  >Pedido Online</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=94455:planejamento-estrategico-2015-2020&catid=34:institucional&Itemid=950" target="_blank" >Planejamento Estratégico</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=9" target="_blank" >Decreto Judiciário</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=11" target="_blank" >Editais da Presidência</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=13" target="_blank" >Atas de Registro de Preço</a></li>
+                                                                  <li><a href="http://www.tjba.jus.br/biblioteca" target="_blank" >Biblioteca</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91796&amp;Itemid=680"  >Juiz de Cooperação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=94423&amp;Itemid=763"  >Licitação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91115&amp;Itemid=742"  >Listas de Telefones</a></li>
+                                                                  <li><a href="https://www.licitacoes-e.com.br/aop/index.jsp?codSite=63378&url=www.tj.ba.gov.br" target="_blank" >Pregão Eletrônico</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91955&amp;Itemid=783"  >Pronunciamentos Técnicos da Fiscalização</a></li>
+                                                                  <li><a href="images/pdf/regimento_interno_atualizado_em_040717.pdf" target="_blank" >Regimento Interno</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="http://www5.tjba.jus.br/linksinternos/links_internos.html" target="_blank" >Sistemas Internos</a></li>
+                                          </div>
+                  </li>
+              </ul>
+            </li>
+                    <li id="institucional">
+              <a href="/index.php?option=com_content&amp;view=article&amp;id=92536&amp;Itemid=581"></a>
+
+              <ul class="tooltipa">
+                  <li class="tooltip_generico institucional_tooltip">
+                    <a class='botao_anterior botao_controle_cycle' id="prev_5" href="#">Prev</a>
+                    <a class='botao_proximo botao_controle_cycle' id="next_5" href="#">Next</a>
+                    <div id='menu_slide'>
+                                                                    <div>
+                          <ul class='item_menu'>
+                                            <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92482&amp;Itemid=917"  >História</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92097&amp;Itemid=743"  >Vice-Presidências</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92530&amp;Itemid=920"  >Legislação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=94532&amp;Itemid=954"  >Estrutura Organizacional</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91115&amp;Itemid=921" target="_blank" >Listas de Telefones</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92526&amp;Itemid=922"  >Resolução</a></li>
+                                                                  <li><a href="images/pdf/regimento_interno_atualizado_em_040717.pdf" target="_blank" >Regimento Interno</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=10" target="_blank" >Portaria</a></li>
+                                                                      </ul>
+                                                        <ul class="item_menu">
+                                                                      <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92575&amp;Itemid=997"  >Composição Atual</a></li>
+                                                                  <li><a href="http://www7.tj.ba.gov.br/secao/publicacao.wsp?tmp.secao=9" target="_blank" >Decreto Judiciário</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=93271&amp;Itemid=1042" target="_blank" >Grupo de Monitoramento e Fiscalização do Sistema Carcerário</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=91796&amp;Itemid=588"  >Juiz de Cooperação</a></li>
+                                                                  <li><a href="/index.php?option=com_content&amp;view=article&amp;id=92597&amp;Itemid=1000"  >Metas do Judiciário</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/conciliacao/" target="_blank" >Núcleo Integrado da Conciliação - NIC</a></li>
+                                                                  <li><a href="http://www5.tjba.jus.br/index.php?option=com_content&view=article&id=94455:planejamento-estrategico-2015-2020&catid=34:institucional&Itemid=950" target="_blank" >Planejamento Estratégico</a></li>
+                                          </div>
+                  </li>
+              </ul>
+            </li>
+              </ul>
+    </div>
+</div>
+        <div class="componetes">
+          <div class="caminho" >      
+<div class="breadcrumbs">
+</div>
+</div>
+
+          <div class="conteudo" >                      	 	
+	<div class="item-page">
+
+
+ 	<dd class="published">
+	Publicado Quinta-feira, 03 Abril 2014 17:01	</dd>
+
+	<h2>
+			Coordenadoria da Mulher		</h2>
+
+
+
+
+
+
+
+	<dl class="article-info">
+	<dt class="article-info-term">Detalhes</dt>
+
+	<dd class="modified">
+	Última atualização em Quarta-feira, 21 Setembro 2016 10:40	</dd>
+
+	</dl>
+
+
+
+<p> </p>
+<div style="background: url('images/bg_coord.jpg'); background-repeat: repeat-x; width: 895px; height: 1615px; padding-left: 15px; padding-right: 15px; line-height: 22px;"><span style="color: #000000;">A Coordenadoria Estadual das Mulheres em Situação de Violência Doméstica e Familiar foi instituída por meio do Decreto Judiciário nº 547, de 19/08/2011, em cumprimento à Resolução nº 128, do Conselho Nacional de Justiça (CNJ), que estabelece a criação das coordenadorias nos Tribunais de Justiça Estaduais, responsáveis pela elaboração de sugestões para o aprimoramento da estrutura do Judiciário na área do combate e prevenção à violência doméstica e familiar contra as mulheres, a fim de garantir os direitos humanos das mulheres nas situações previstas na Lei Maria da Penha.</span><br /><br /><span style="color: #000000;">A Coordenadoria tem, também, a incumbência de promover a articulação interna e externa do Poder Judiciário com outros órgãos governamentais e não governamentais, além de atuar sob as diretrizes do CNJ em sua coordenação de políticas públicas a respeito do tema. A unidade é vinculada à Assessoria Especial da Presidência II – Assuntos Institucionais.</span><br /><br /><span style="color: #000000;">A Lei nº 11.340/2006, mais conhecida como Lei Maria da Penha, promoveu mudanças no tratamento da questão da violência doméstica e familiar, dentre elas o aumento no rigor das punições das agressões contra a mulher quando ocorridas no âmbito doméstico ou familiar. Por meio da Coordenadoria, o Tribunal de Justiça do Estado da Bahia promove ações de conscientização dos direitos das mulheres e de incentivo à legislação federal. Merece especial destaque na aplicação desta Lei, a imposição de medidas protetivas à ofendida e contra o agressor.</span> <br /><br /><span style="color: #ffffff;"><strong>ATRIBUIÇÕES DA COORDENADORIA:</strong></span><br /><span style="color: #000000;">- Elaborar sugestões para a prevenção à violência contra as mulheres;</span><br /><span style="color: #000000;">- Dar suporte aos magistrados, servidores e equipes multiprofissionais, visando a melhoria da prestação jurisdicional;</span><br /><span style="color: #000000;">- Promover a articulação interna e externa do Poder Judiciário com órgãos governamentais e não governamentais;</span><br /><span style="color: #000000;">- Colaborar para a formação de magistrados e servidores na área do combate/prevenção à violência doméstica e familiar contra as mulheres;</span><br /><span style="color: #000000;">- Recepcionar, no âmbito de cada Estado, dados, sugestões e reclamações referentes aos serviços de atendimento à mulher em situação de violência, promovendo os encaminhamentos e divulgações pertinentes;</span><br /><span style="color: #000000;">- Fornecer os dados referentes aos procedimentos que envolvam a Lei nº 11.340/2006 ao Conselho Nacional de Justiça, promovendo as mudanças e adaptações necessárias nos sistemas de controle e informações processuais existentes;</span><br /><span style="color: #000000;">- Atuar sob as diretrizes do Conselho Nacional de Justiça em sua coordenação de políticas públicas a respeito da violência doméstica e familiar contra a mulher.</span> <br /><br /><span style="color: #ffffff;"><strong>COMO ENTRAR EM CONTATO COM A COORDENADORIA:</strong></span><br /><span style="color: #000000;">Em situação de violência doméstica, entre em contato pelos canais abaixo:</span><br /><br /><span style="color: #000000;"><strong>Endereço:</strong> 5ª Avenida do CAB, nº 560, 3º andar, sala 303 do Anexo, Centro Administrativo, CEP 41.745-971, Salvador/BA.</span><br /><span style="color: #000000;"><strong>Telefones:</strong> (71) 3372-1867/1895/5525</span><br /><span style="color: #000000;"><strong>E-mail:</strong></span> <a href="mailto:
+ <script type='text/javascript'>
+ <!--
+ var prefix = '&#109;a' + 'i&#108;' + '&#116;o';
+ var path = 'hr' + 'ef' + '=';
+ var addy39744 = 'c&#111;&#111;rd&#101;n&#97;d&#111;r&#105;&#97;m&#117;lh&#101;r' + '&#64;';
+ addy39744 = addy39744 + 'tjb&#97;' + '&#46;' + 'j&#117;s' + '&#46;' + 'br';
+ document.write('<a ' + path + '\'' + prefix + ':' + addy39744 + '\'>');
+ document.write(addy39744);
+ document.write('<\/a>');
+ //-->\n </script><script type='text/javascript'>
+ <!--
+ document.write('<span style=\'display: none;\'>');
+ //-->
+ </script>O endereço de e-mail address está sendo protegido de spambots. Você precisa ativar o JavaScript enabled para vê-lo.
+ <script type='text/javascript'>
+ <!--
+ document.write('</');
+ document.write('span>');
+ //-->
+ </script>"><span style="color: #cc99ff;"><span style="color: #cc99ff;">
+ <script type='text/javascript'>
+ <!--
+ var prefix = '&#109;a' + 'i&#108;' + '&#116;o';
+ var path = 'hr' + 'ef' + '=';
+ var addy27285 = 'c&#111;&#111;rd&#101;n&#97;d&#111;r&#105;&#97;m&#117;lh&#101;r' + '&#64;';
+ addy27285 = addy27285 + 'tjb&#97;' + '&#46;' + 'j&#117;s' + '&#46;' + 'br';
+ document.write('<a ' + path + '\'' + prefix + ':' + addy27285 + '\'>');
+ document.write(addy27285);
+ document.write('<\/a>');
+ //-->\n </script><script type='text/javascript'>
+ <!--
+ document.write('<span style=\'display: none;\'>');
+ //-->
+ </script>O endereço de e-mail address está sendo protegido de spambots. Você precisa ativar o JavaScript enabled para vê-lo.
+ <script type='text/javascript'>
+ <!--
+ document.write('</');
+ document.write('span>');
+ //-->
+ </script></span></span></a><br /><br /><span style="color: #000000;">Se acontecer qualquer violação ao direito da mulher nas situações previstas pela Lei Maria da Penha, procurar a Delegacia de Atendimento à Mulher - DEAM mais próxima.</span><br /><span style="color: #000000;">&gt;&gt;</span> <a href="images/pdf/lista_deam.pdf" target="_blank"><span style="color: #cc99ff;"><span style="color: #cc99ff;"><strong>Consulte aqui a lista das Delegacias de Atendimento à Mulher - DEAM</strong></span></span></a><br /><span style="color: #000000;">Nos locais onde não há Delegacia de Atendimento à Mulher, procurar a Delegacia de Polícia mais próxima.</span><br /><span style="color: #000000;"><strong>DENUNCIE!</strong> // Disque Denúncia da Polícia Civil // Capital: (71) 3235-0000 e Interior: 181</span><br /><br /><span style="color: #ffffff;"><strong>CENTRAL DE ATENDIMENTO À MULHER - DISQUE 180</strong></span><br /><span style="color: #000000;">O Ligue 180 não é um Disque Denúncia, é uma Central de Atendimento que tem como foco principal ouvir a demanda recebida e adotar o procedimento mais adequado para cada caso, podendo, também, caso receba uma denúncia, encaminhar esta notícia aos órgãos competentes para que iniciem um processo de investigação e tratamento. No caso da Central de Atendimento à Mulher, para três tipos de registros são adotados procedimentos de encaminhamento para tratamento e apuração, sendo eles: o registro de Reclamações e as denúncias de Cárcere Privado e Tráfico de Pessoas.</span> <br /><br /><span style="color: #ffffff;">"A Coordenadoria da Mulher, do Tribunal de Justiça da Bahia, visando contribuir com a disseminação do conhecimento sobre “Violência Doméstica contra a mulher” publica, com a autorização dos palestrantes do dia 17 de outubro de 2016, no auditório do Hotel Bahia Othon Palace, os slides apresentados, bem como os artigos sobre a temática."<br /></span><a href="images/pdf/ainda-sobre-a-lei-maria-da-penha-uma-tentativa.pdf" target="_blank">- Ainda sobre a Lei Maria da Penha</a><br /><a href="images/pdf/apresentacao-congresso-violencia-domestica.pdf" target="_blank">- Apresentação - Congresso</a><br /><a href="images/pdf/midia-e-violencoa-simbolica-contra-a-mulher-doroteia-agosto-2016-2.pdf" target="_blank">- Ministério Público: O Guardião da Cidadania</a><br /><a href="images/pdf/o-machismo-que-mata-ramon-arce.pdf" target="_blank">- O machismo que mata</a><br /><a href="images/pdf/respeitar-a-diferenca-e-fazer-valer-a-igualdade-entre-homem-e-mulher.pdf" target="_blank">- Respeitar a diferença e fazer valer a igualdade entre homem e mulher</a><br /><a href="images/pdf/ronda-maria-da-penha.pdf" target="_blank">- Ronda Maria da Penha</a><br /><br /><span style="color: #ffffff;"><strong>PUBLICAÇÕES PARA DOWNLOAD:</strong></span><br /><span style="color: #000000;">-</span> <a href="http://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm" target="_blank"><span style="color: #ff00ff;"><span style="color: #ff00ff;">Lei Maria da Penha</span></span></a><br /><span style="color: #000000;">-</span> <span style="color: #ff00ff;"><span style="color: #ff00ff;">Programa Pró-Equidade de Gênero e Raça</span></span><br /><span style="color: #000000;">-</span> <span style="color: #ff00ff;"><span style="color: #ff00ff;">Legislação da Mulher 4ª Edição, 2011</span></span> <img src="images/rodape_mulher.jpg" border="0" width="895px" height="489px" style="margin-top: 4px;" /></div>
+<script>
+	jQuery('.item-page img').each(function(){
+		var title = jQuery(this).attr('title');
+		var alt = jQuery(this).attr('alt');
+
+		if((title == '' || title != 'undefined') && alt != ''){
+			jQuery(this).addClass('caption').attr('title', alt);
+		}
+	});
+</script>
+
+
+	
+
+
+
+
+	<ul class="actions">
+			<li class="button_back">
+			<a style="text-decoration: none;" href="#"  onclick="javascript:history.go(-1);return false"/> <img border="0" alt="Voltar" src="../images/banners/bt_voltar.jpg"/>  </a>
+		</li>
+					<li class="print-icon">
+			<a href="/index.php?option=com_content&amp;view=article&amp;id=93495:coordenadoria-da-mulher&amp;catid=80&amp;Itemid=1054&amp;tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Imprimir" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><img src="/media/system/images/printButton.png" alt="Imprimir"  /></a>			</li>
+		
+		
+		
+			
+        <li class="share" style="position: relative; left: 95px; top: 0px; list-style-type: none;">
+	
+    <div id='fb-root'></div>
+    <script src='http://connect.facebook.net/en_US/all.js'></script>
+    <p><a href="#" onclick='postToFeed(); return false;' style="text-decoration: none"><img src="../images/banners/ic_compartilhar.jpg" /></a></p>
+    <p id='msg'></p>
+    
+	    <script> 
+      FB.init({appId: "576509942377510", status: true, cookie: true});
+
+      function postToFeed() {
+
+        // calling the API ...
+        var obj = {
+          method: 'feed',
+          link: 'http://www5.tjba.jus.br/index.php?option=com_content&view=article&/index.php?option=com_content&amp;view=article&amp;id=93495:coordenadoria-da-mulher&amp;catid=80:cidadao&amp;Itemid=1054',
+		  picture: 'http://www5.tjba.jus.br/images/M_images/marca_tjba.png',
+          name: 'Tribunal de Justiça do Estado da Bahia',
+		  caption: 'Coordenadoria da Mulher',
+          description: 'Acesse o portal e saiba mais sobre essas e outras notícias. http://www5.tjba.jus.br/index.php'
+        };
+
+        function callback(response) {
+          document.getElementById('msg').innerHTML = "";
+        }
+
+        FB.ui(obj, callback);
+      }
+    </script> 
+	</li>	
+    
+    </ul>
+
+</div></div>
+
+            <!-- <div class="conteudo_lateral" ></div>
+              <div id="rightTop"></div>
+              <div id="maisnoticias" > </div>
+            </div> -->
+            <div class="clr"></div>
+               <!-- <p align="right" style="width:650px;"><a href="#" class="button_back" onclick="javascript:history.go(-1);return false"/> <img src="../infanciaejuventude/templates/template_cij/images/bt_voltar.png" width="25" height="19" />&nbsp;&nbsp;Voltar </a></p>        -->
+              <div class="clr"></div>
+          </div>
+                 <div class="clr"></div>
+
+      </div>
+    </div>
+  </div>
+  <!-- RODAP� -->
+    <div id="limit_corpo">
+      <div id="lai">
+        <div class="lai_icon"><div class="bannergroup">
+
+	<div class="banneritem">
+																																																															<a
+							href="/index.php?option=com_banners&amp;task=click&amp;id=28" target="_blank"
+							title="Serviço de Informações ao Cidadão (SIC)">
+							<img
+								src="http://www5.tjba.jus.br/images/banners/sic_marca.png"
+								alt="Serviço de Informações ao Cidadão (SIC)"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+</div>
+</div>
+      </div>
+    </div>
+    <div id="rodape" >
+      <div id="limit8">
+          <div id="rodapecontent" >
+              <div id="logorodape"></div>
+
+            <!--div id="rodapedados">
+              <div id="rodapetel"></div>
+              <div class="texto_rodape"></div>
+            </div-->
+
+            <div id="rodapedados">
+                <div id="rodapeend"></div>
+                <div class="texto_rodape">
+
+<div class="custom"  >
+	<p>5ª Av. do CAB, nº 560. Salvador/BA - Brasil - CEP 41745-971</p></div>
+</div>
+            </div>
+            <div id="redes">
+              <div class="rotulo_rodape" >Redes Sociais</div>
+              <div class="texto_rodape">
+
+<div class="custom"  >
+	<p><a href="https://www.facebook.com/TribunalJusticaBA?ref=ts&amp;fref=ts" target="_blank">  <img src="images/banners/ic_face.png" border="0" alt="" /></a>   <a href="https://twitter.com/tjbahia" target="_blank"><img src="images/banners/ic_twitter.png" border="0" alt="" /></a>   <a href="https://www.youtube.com/user/tribunaljusticaba" target="_blank"><img src="images/banners/ic_youtube.png" border="0" alt="" /></a>   <a href="index.php?option=com_ninjarsssyndicator&amp;feed_id=1&amp;format=raw" target="_blank"><img src="images/banners/ic_rss.png" border="0" alt="" /></a>   <a href="https://www.flickr.com/tjbahia" target="_blank"><img src="images/banners/flickr.png" border="0" alt="" /></a></p></div>
+</div>
+            </div>
+            <div id="mobile">
+              <div class="titulo"><span class="pre-texto">APP</span><span class="suf-texto">TJBA MOBILE</div>
+              <div class="app"><a href="https://itunes.apple.com/br/app/tjba-mobile/id591141488" target="_blank"><img src="images/banners/pixel.gif"></a></div>
+              <div class="google"><a href="https://play.google.com/store/apps/details?id=br.com.solutis.tjba.mobile&feature=nav_result#?t=W251bGwsMSwxLDMsImJyLmNvbS5zb2x1dGlzLnRqYmEubW9iaWxlIl0." target="_blank"><img src="images/banners/pixel.gif"></a></div>
+            </div>
+
+          </div>
+      </div>
+    </div>
+  <!-- FIM RODAP� -->
+
+
+        
+
+  <div id="js-menu_decretos" style="display: none;">
+    <script type="text/javascript">
+	function iFrameHeight() {
+		var h = 0;
+		if (!document.all) {
+			h = document.getElementById('blockrandom').contentDocument.height;
+			document.getElementById('blockrandom').style.height = h + 60 + 'px';
+		} else if (document.all) {
+			h = document.frames('blockrandom').document.body.scrollHeight;
+			document.all.blockrandom.style.height = h + 20 + 'px';
+		}
+	}
+</script>
+
+<iframe onload="iFrameHeight()"	id="blockrandom"
+	name=""
+	src="http://www5.tjba.jus.br/menu_pje/links/decretos.html"
+	width="100%"
+	height="200"
+	scrolling="auto"
+	frameborder="1"
+	class="wrapper" >
+	Sem Iframes</iframe>
+
+  </div>
+
+  <script type="text/javascript">
+    jQuery(document).ready(function(){
+      var link_consulta = "http://www5.tjba.jus.br/menu_pje/consulta-processual/consulta.html";
+      var link_links = "http://www5.tjba.jus.br/menu_pje/links/links.html";
+      var link_decretos = "http://www5.tjba.jus.br/menu_pje/links/decretos.html";
+
+      var decretos = jQuery("#js-menu_decretos").html();
+
+      //var html_menu = "<ul class='contMenuConsultaDiario' style='display: none; left: -577px;'><li class='m_div_r'><iframe class='iframe_consulta' frameborder='0' style='overflow: hidden;' scrolling='no' data-src='"+link_decretos+"' src='"+link_decretos+"'></iframe><iframe class='iframe_links' frameborder='0' style='overflow: hidden;' scrolling='no' data-src='"+link_links+"' src='"+link_links+"'></iframe></li></ul>";
+
+      var html_menu = "<ul class='contMenuConsultaDiario' style='display: none; left: -577px;height:330px;'><li class='m_div_r'>"+decretos+"<iframe class='iframe_links' frameborder='0' style='overflow: hidden;' scrolling='no' data-src='"+link_links+"' src='"+link_links+"'></iframe></li></ul>";
+
+      var html_menu_consulta = "<iframe class='iframe_consulta_saj' frameborder='0' style='overflow: hidden;' scrolling='no' data-src='"+link_consulta+"' src='"+link_consulta+"'></iframe>";
+
+      jQuery('#menu .menu_id:eq(2) a:first').html("PJe"+html_menu);
+
+      //jQuery('#_mapconsulta, .caixaimagem').remove();
+      jQuery('#seletor_consulta #_mapconsulta, #seletor_consulta .caixaimagem').remove();
+      jQuery("#menu .menu_id:eq(0) iframe[src='http://www2.tjba.jus.br/consultaprocessual/consulta.wsp']").after(html_menu_consulta);
+      jQuery("#menu .menu_id:eq(1) ul.contMenuConsultaDiario").removeClass('seletor_diario').addClass('diario_justica_eletronico');
+    });
+  </script>
+
+
+<style type="text/css">
+  @import url(http://fonts.googleapis.com/css?family=Oswald);
+
+  .menu_decretos h1{
+    color: #688CA8;
+    text-align: center;
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+  }
+  .menu_decretos li{
+    list-style-type: square;
+    width: auto !important;
+    height: auto;
+    min-height: 0px !important;
+    padding: 0px !important;
+    float: none !important;
+    display: block !important;
+    text-align: left;
+  }
+  .menu_decretos li, .menu_decretos a{
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif !important;
+    color: #fff;
+    font-size: 13px;
+    line-height: 25px;
+    margin: 0 0 0px 0 !important;
+  }
+  .menu_decretos li a:hover{
+    background: none !important;
+  }
+  .menu_decretos ul{
+    padding-left: 20px !important;
+    margin-left: 27px !important;
+    display: block !important;
+    width: 360px !important;
+    height: 135px !important;
+    margin-top: 10px !important;
+    position: initial !important;
+  }
+  #menu_decretos ul{
+    border-bottom: none !important;
+  }
+  .menu_decretos li a{
+    text-decoration: none;
+  }
+  .menu_decretos a{
+    cursor:pointer;
+  }
+  .menu_decretos input{
+    background-image: linear-gradient(to bottom, #00376A, #0066B1);
+    border: solid 2px #006EBE;
+    color: #fff;
+    padding: 5px 25px;
+    border-radius: 22px;
+    margin: auto;
+    margin-top: 15px;
+    font-weight: bold;
+    margin-left: 115px;
+    font-family: 'Oswald', sans-serif;
+  }
+  .menu_decretos img{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-top: 20px;
+  }
+  .menu_decretos input:hover{
+    background-color: #0068DC;
+  }
+  .menu_decretos{
+    width: 380px;
+    height: 200px !important;
+    margin: auto;
+    float: left;
+    margin-top: 5px;
+  }
+  .ver_todos_decretos{
+    float: right !important;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+  }
+  .ver_todos_decretos:hover{
+    background: none !important;
+  }
+  
+  #redes {
+    float: left;
+    text-align: center;
+    margin-left: 145px;
+  }
+</style>
+
+</body>
+</html>
