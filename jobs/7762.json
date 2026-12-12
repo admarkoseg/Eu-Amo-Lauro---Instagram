@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Cursos",
  "title": "Curso grátis de *IA para empreendedores*",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7762/cand-2.jpg",
+ "credit": "Oficina para empreendedoras em Lauro · Foto: Viviane Moreira/Prefeitura",
+ "pan": 0.45,
  "photo_pages": [
   "https://laurodefreitas.ba.gov.br/site/noticia/1782026-prefeitura-realiza-workshop-para-capacitar-mulheres-empreendedoras-com-estratagias-de-planejamento-e-empregabilidade/7791",
   "https://laurodefreitas.ba.gov.br/site/noticia/inscricoes-abertas-para-oficina-gratuita-de-gestao-financeira-destinada-a-empreendedores/7589",
