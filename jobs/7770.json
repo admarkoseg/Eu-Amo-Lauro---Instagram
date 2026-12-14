@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Serviço",
  "title": "Defensoria no WhatsApp: *começa nesta terça (15/12)*",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7770/defensoria-lauro.jpg",
+ "credit": "Defensoria Pública em Lauro · Foto: Prefeitura de Lauro de Freitas",
+ "pan": 0.45,
  "photo_pages": [
   "https://laurodefreitas.ba.gov.br/site/noticia/guarda-municipal-de-lauro-de-freitas-celebra-14-anos-com-assinatura-de-convenio-inedito-com-defensoria-publica-do-estado/2919",
   "https://laurodefreitas.ba.gov.br/site/noticia/prefeitura-e-defensoria-publica-realizam-mutirao-juridico-nesta-quarta-10-e-quinta-11-em-lauro-de-freitas/3699",
