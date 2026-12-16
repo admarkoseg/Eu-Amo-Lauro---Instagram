@@ -611,5 +611,10 @@
   "feed": "18102136715692647",
   "story": "18108027617453373",
   "obs": "automático"
+ },
+ "7793": {
+  "feed": "18103957133420071",
+  "story": "17933322420436186",
+  "obs": "automático (raw.githubusercontent após erro de mídia na CDN)"
  }
 }
