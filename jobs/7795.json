@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Utilidade",
  "title": "Coleta de lixo em Lauro: *veja o horário do seu bairro*",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7795/cand-2.jpg",
+ "credit": "Coleta em Lauro · Foto: Gabriel Soares/Prefeitura de Lauro de Freitas",
+ "pan": 0.38,
  "photo_pages": [
   "https://laurodefreitas.ba.gov.br/site/noticia/mutiroes-reciclagem-e-cuidado-com-a-cidade-marcam-a-limpeza-urbana-de-lauro-de-freitas-em-2025/6741",
   "https://laurodefreitas.ba.gov.br/2022/noticia/jambeiro-recebe-mutirao-de-limpeza/5616",
