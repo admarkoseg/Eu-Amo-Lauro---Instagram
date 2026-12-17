@@ -75,3 +75,4 @@ Toda matéria publicada em euamolauro.com.br ganha, no mesmo dia, uma versão no
 
 ## Vocabulário da casa
 - Nunca usar "feira de adoção": é sempre "evento de adoção" (texto, legenda e artes).
+- Autor das matérias no WordPress: SEMPRE Rodrigo Chetto (author ID 2).
