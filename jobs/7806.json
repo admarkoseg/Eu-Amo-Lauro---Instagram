@@ -1,3 +1,51 @@
-{"post_id": 7806, "link": "https://euamolauro.com.br/limpeza-de-praia-vilas-do-atlantico-51/", "kind": "carousel",
- "photo_pages": ["https://limpezadepraia.com.br/", "https://www.limpezadepraia.com.br/"],
- "extra_image_urls": ["https://jtrielyhqohjtsdavbiy.supabase.co/storage/v1/object/public/fotos/7c82a04e-66f0-44c7-8a9c-66ba818f40b0/1797435739038-wo3em3.jpg"]}
+{
+ "post_id": 7806,
+ "link": "https://euamolauro.com.br/limpeza-de-praia-vilas-do-atlantico-51/",
+ "kind": "carousel",
+ "photo_pages": [
+  "https://limpezadepraia.com.br/",
+  "https://www.limpezadepraia.com.br/"
+ ],
+ "extra_image_urls": [
+  "https://jtrielyhqohjtsdavbiy.supabase.co/storage/v1/object/public/fotos/7c82a04e-66f0-44c7-8a9c-66ba818f40b0/1797435739038-wo3em3.jpg"
+ ],
+ "label": "51ª limpeza de praia",
+ "title": "Sábado (19) tem *mutirão na praia* de Vilas do Atlântico",
+ "cover_file": "covers/7806/foto.jpg",
+ "credit": "Mutirão em Vilas · Foto: Divulgação/Essa Praia Também é Minha!",
+ "pan": 0.5,
+ "slides": [
+  {
+   "label": "Quando e onde",
+   "heading": "Sábado (19), das 8h30 às 12h",
+   "bullets": [
+    "Barraca Araruama, Vilas do Atlântico",
+    "Rua Praia de Araruama, módulo 02",
+    "Grátis e para todas as idades",
+    "Criança vai com um responsável"
+   ]
+  },
+  {
+   "label": "Pelo app ComJunto",
+   "heading": "Inscrição, check-in e certificado",
+   "bullets": [
+    "Garanta a vaga no ComJunto",
+    "Check-in no celular ao chegar",
+    "Certificado de voluntário depois",
+    "Link na bio e nos Stories"
+   ]
+  },
+  {
+   "label": "O que levar",
+   "heading": "Luvas e sacos a gente dá",
+   "bullets": [
+    "Garrafinha de água",
+    "Protetor solar e boné",
+    "Roupa confortável",
+    "Já são 3,8 toneladas de lixo retiradas"
+   ]
+  }
+ ],
+ "cta": "Chame a família e os amigos!",
+ "caption": "🌊🧤 Sábado tem mutirão em Vilas! O projeto Essa Praia Também é Minha! faz a sua 51ª limpeza de praia em Lauro de Freitas 💚\n\n📅 Sábado, 19/12, das 8h30 às 12h\n📍 Barraca Araruama, Rua Praia de Araruama, módulo 02, Vilas do Atlântico\n🆓 Grátis e para todas as idades (criança com um responsável)\n📲 Inscrição, check-in e certificado pelo app ComJunto: comjunto.com.br/ev/69a97340\n🎒 Leve garrafinha de água, protetor solar, boné e roupa confortável. Luvas e sacos são da organização\n\nDesde 2022 foram 50 limpezas, cerca de 3,8 toneladas de resíduos retirados e 2.212 presenças de voluntários. Bora fazer a 51ª juntos?\n\n🐾 E à tarde, das 14h às 18h, tem Adote no Parque no Parque Shopping Bahia.\n\n🔗 Matéria completa: link na bio\nFonte: @limpezadepraia\n\n#LauroDeFreitas #EuAmoLauro #LauroDeFreitasBA #RMS #Bahia #LimpezaDePraia #EssaPraiaTambémÉMinha #VilasDoAtlântico #Voluntariado"
+}
