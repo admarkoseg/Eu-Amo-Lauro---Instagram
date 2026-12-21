@@ -4,8 +4,8 @@
  "kind": "carousel",
  "label": "Faculdade pública",
  "title": "Sisu 2027: *inscrições de 19 a 23/01*, grátis e online",
- "cover_file": "",
- "credit": "",
+ "cover_file": "covers/7842/cand-6.jpg",
+ "credit": "Lauro de Freitas · Foto: Arquivo/Prefeitura de Lauro de Freitas",
  "pan": 0.5,
  "photo_pages": [
   "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/sisu-2027-inscricoes-serao-abertas-de-19-a-23-de-janeiro",
@@ -23,7 +23,7 @@
     "19 a 23/01: inscrições, até 23h59",
     "29/01: resultado da chamada regular",
     "29/01 a 02/02: lista de espera"
-  ]
+   ]
   },
   {
    "label": "Quem pode",
