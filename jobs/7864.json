@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Consumidor",
  "title": "Procon na ceia: *7 lojas autuadas* em Lauro",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7864/cand-2.jpg",
+ "credit": "Operação Ceia de Natal, Lauro de Freitas · Foto: Jean Victor/Prefeitura de Lauro de Freitas",
+ "pan": 0.4,
  "photo_pages": [
   "https://laurodefreitas.ba.gov.br/site/noticia/22122026-procon-de-lauro-de-freitas-fiscaliza-52-estabelecimentos-em-operacao-ceia-de-natal-2026/8420",
   "https://laurodefreitas.ba.gov.br/site/noticia/482026-procon-de-lauro-de-freitas-inicia-operacao-dia-dos-pais-e-reforca-fiscalizacao-no-comercio/7739",
@@ -37,7 +37,7 @@
    "label": "Denuncie",
    "heading": "Procon de Lauro",
    "bullets": [
-    "denuncia.procon@laurodefreitas.ba.br",
+    "E-mail: denuncia.procon@ laurodefreitas.ba.br",
     "Telefone (71) 3190-5951",
     "SAC Municipal, Shopping Passeio Norte (seg. a sex.)",
     "Dia 25 é feriado: prefira o e-mail"
