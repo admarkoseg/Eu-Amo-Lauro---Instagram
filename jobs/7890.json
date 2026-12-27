@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Serviço",
  "title": "Carteira de vacinação *no celular, de graça*",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7890/cand-4.jpg",
+ "credit": "Vacinação em USF de Lauro · Foto: Jean Victor/Prefeitura de Lauro de Freitas",
+ "pan": 0.6,
  "photo_pages": [
   "https://www.pexels.com/photo/a-person-injecting-the-patient-5234490/",
   "https://laurodefreitas.ba.gov.br/site/noticia/1182026-prefeitura-de-lauro-de-freitas-realiza-campanha-de-multivacinaaao-durante-todo-o-mas-de-agosto/7768",
