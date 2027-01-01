@@ -4,9 +4,9 @@
  "kind": "carousel",
  "label": "Previsão do tempo",
  "title": "Vai dar praia? *Dá, com fé!* 1º fim de semana de 2027",
- "cover_file": "",
- "credit": "",
- "pan": 0.5,
+ "cover_file": "covers/7946/cand-2.jpg",
+ "credit": "Orla de Lauro · Foto: Viviane Moreira/Prefeitura de Lauro de Freitas",
+ "pan": 0.4,
  "photo_pages": [
   "https://laurodefreitas.ba.gov.br/site/noticia/praias-de-lauro-de-freitas-atraem-turistas-na-alta-temporada-de-verao/6761",
   "https://laurodefreitas.ba.gov.br/site/noticia/prefeitura-reforca-atuacao-de-salva-vidas-e-orienta-banhistas-na-orla-de-lauro-de-freitas/6962",
