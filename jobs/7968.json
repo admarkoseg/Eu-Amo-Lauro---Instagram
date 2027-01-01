@@ -1,3 +1,44 @@
-{"post_id": 7968, "kind": "carousel",
- "photo_pages": ["https://laurodefreitas.ba.gov.br/site/noticia/29122026-prefeitura-de-lauro-de-freitas-inicia-vacinacao-contra-a-mpox-para-publico-prioritario/8441",
- "https://www.ba.gov.br/saude/noticias/2026-12/159711/bahia-recebe-novas-doses-de-vacina-contra-mpox-e-reforca-vigilancia-em"]}
+{
+ "post_id": 7968,
+ "kind": "carousel",
+ "link": "https://euamolauro.com.br/mpox-lauro-de-freitas-casos-vacinacao/",
+ "label": "Saúde",
+ "title": "Lauro tem 5 casos de *mpox* e começa a vacinar o público prioritário",
+ "cover_file": "covers/7968/foto.jpg",
+ "credit": "Vacina contra mpox · Foto: Jean Victor/Prefeitura de Lauro de Freitas",
+ "pan": 0.5,
+ "slides": [
+  {
+   "label": "Casos em Lauro",
+   "heading": "5 casos confirmados",
+   "bullets": [
+    "Moradores do município",
+    "Nota da Prefeitura de 29/12/2026",
+    "Vigilância acompanha os pacientes",
+    "Nota não traz suspeitos nem internados"
+   ]
+  },
+  {
+   "label": "Vacinação",
+   "heading": "Começou em 29/12, no CTA/SAE",
+   "bullets": [
+    "2 doses enviadas pela Sesab",
+    "Público definido pelo Ministério da Saúde",
+    "Convocação feita pela Prefeitura",
+    "Sem vacinação por procura espontânea"
+   ]
+  },
+  {
+   "label": "Fique atento",
+   "heading": "Sintomas da mpox",
+   "bullets": [
+    "Lesões na pele e febre",
+    "Ínguas e dores no corpo",
+    "Dor de cabeça, calafrios e fraqueza",
+    "Com sintomas, procure uma unidade de saúde"
+   ]
+  }
+ ],
+ "cta": "Compartilhe informação, não pânico.",
+ "caption": "ℹ️ Mpox em Lauro de Freitas: a Prefeitura confirmou 5 casos entre moradores (nota de 29/12) e começou a vacinar o público prioritário no CTA/SAE.\n\n💉 A convocação é feita diretamente pela Prefeitura. Não há vacinação por procura espontânea.\n🩺 Sintomas: lesões na pele, febre, ínguas, dor de cabeça, dores no corpo, calafrios e fraqueza. Se notar sinais, procure uma unidade de saúde.\n\n🔗 Matéria completa, com as fontes oficiais: link na bio\nFontes: Prefeitura de Lauro de Freitas, Sesab e Ministério da Saúde\n\n#LauroDeFreitas #EuAmoLauro #LauroDeFreitasBA #RMS #Bahia #Mpox #Saúde #Vacinação"
+}
